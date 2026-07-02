@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu — La Table du 7</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Work+Sans:wght@300;400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink: #241A17; --gold: #B8923F; --text: #3A2E29; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Work Sans', sans-serif; color: var(--text); padding: 48px; max-width: 800px; margin: 0 auto; }
+    h1 { font-family: 'Fraunces', serif; font-size: 2.2rem; color: var(--ink); }
+    .sub { font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin: 8px 0 32px; }
+    h2 { font-family: 'Fraunces', serif; font-size: 1.2rem; color: var(--ink); margin: 28px 0 12px; border-bottom: 1px solid #ddd; padding-bottom: 6px; }
+    .dish { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px dotted #ddd; }
+    .dish:last-child { border-bottom: none; }
+    .name { font-weight: 500; }
+    .desc { font-size: 0.85rem; color: #666; font-weight: 300; margin-top: 2px; }
+    .price { font-family: 'IBM Plex Mono', monospace; white-space: nowrap; color: var(--gold); }
+    .formula { text-align: center; border: 1px solid #ddd; padding: 20px; margin: 24px 0; border-radius: 8px; }
+    .legal { font-size: 0.75rem; color: #888; margin-top: 40px; text-align: center; }
+    .no-print { margin-bottom: 24px; }
+    @media print {
+      .no-print { display: none; }
+      body { padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="no-print">
+    <button onclick="window.print()" style="padding:10px 20px;cursor:pointer;border-radius:8px;border:1px solid #ccc;background:#fff;">Imprimer / Enregistrer en PDF</button>
+    <a href="index.html" style="margin-left:12px;color:#B8923F;">← Retour au site</a>
+  </div>
+
+  <h1>La Table du 7</h1>
+  <p class="sub">7 Bd Georges Leygues · 47300 Villeneuve-sur-Lot · 05 53 70 10 87</p>
+
+  <div class="formula">
+    <strong>Formule du midi — 16 €</strong><br>
+    Entrée + plat du jour ou plat + dessert
+  </div>
+
+  <h2>Entrées</h2>
+  <div class="dish"><div><div class="name">Terrine de canard maison</div><div class="desc">Pain grillé, confiture d'oignons</div></div><div class="price">9 €</div></div>
+  <div class="dish"><div><div class="name">Velouté de saison</div><div class="desc">Selon le marché, crème fraîche</div></div><div class="price">8 €</div></div>
+  <div class="dish"><div><div class="name">Salade du 7</div><div class="desc">Gésiers confits, noix, tomme</div></div><div class="price">11 €</div></div>
+
+  <h2>Plats</h2>
+  <div class="dish"><div><div class="name">Magret de canard</div><div class="desc">Jus au miel, pommes sarladaises</div></div><div class="price">18 €</div></div>
+  <div class="dish"><div><div class="name">Suprême de volaille fermière</div><div class="desc">Sauce aux morilles, légumes du jour</div></div><div class="price">16 €</div></div>
+  <div class="dish"><div><div class="name">Pavé de poisson du jour</div><div class="desc">Beurre blanc, riz du Lot</div></div><div class="price">17 €</div></div>
+
+  <h2>Desserts</h2>
+  <div class="dish"><div><div class="name">Pruneaux d'Agen à l'Armagnac</div><div class="desc">Glace vanille</div></div><div class="price">7 €</div></div>
+  <div class="dish"><div><div class="name">Tarte fine aux pommes</div><div class="desc">Caramel au beurre salé</div></div><div class="price">7 €</div></div>
+  <div class="dish"><div><div class="name">Café gourmand</div><div class="desc">Trois mignardises maison</div></div><div class="price">6 €</div></div>
+
+  <p class="legal">Prix TTC, service compris. Informez-nous de vos allergies. Carte susceptible d'évoluer.</p>
+</body>
+</html>

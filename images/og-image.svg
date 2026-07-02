@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#241A17"/>
+  <circle cx="600" cy="280" r="120" fill="#5A3154" stroke="#D8B96A" stroke-width="4"/>
+  <text x="600" y="310" text-anchor="middle" font-family="Georgia, serif" font-size="140" font-weight="600" fill="#FBF7F0">7</text>
+  <text x="600" y="420" text-anchor="middle" font-family="sans-serif" font-size="42" fill="#D8B96A">La Table du 7</text>
+  <text x="600" y="470" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#EFE6D8" opacity="0.85">Restaurant · Villeneuve-sur-Lot</text>
+</svg>
