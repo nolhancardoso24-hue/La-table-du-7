@@ -3,12 +3,12 @@
 
   var HOURS = {
     0: null,
-    1: [{ open: 9, close: 14.5 }, { open: 19, close: 22 }],
-    2: [{ open: 9, close: 14.5 }, { open: 19, close: 22 }],
-    3: [{ open: 9, close: 14.5 }, { open: 19, close: 22 }],
-    4: [{ open: 9, close: 14.5 }, { open: 19, close: 22 }],
-    5: [{ open: 9, close: 14.5 }, { open: 19, close: 22 }],
-    6: [{ open: 9, close: 14.5 }, { open: 19, close: 22 }]
+    1: [{ open: 9, close: 14 }],
+    2: [{ open: 9, close: 14 }, { open: 18, close: 22 }],
+    3: [{ open: 9, close: 14 }, { open: 18, close: 22 }],
+    4: [{ open: 9, close: 14 }, { open: 18, close: 22 }],
+    5: [{ open: 9, close: 14 }, { open: 18, close: 22 }],
+    6: [{ open: 9, close: 14 }, { open: 18, close: 22 }]
   };
 
   function pad(n) {
