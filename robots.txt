@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nolhancardoso24-hue.github.io/La-table-du-7/sitemap.xml
